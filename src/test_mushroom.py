@@ -48,7 +48,7 @@ if __name__ == "__main__":
     X_train, X_test, y_train, y_test = preprocess.preprocess_data(df)
     clf = train_and_evaluate(X_train, X_test, y_train, y_test)
     
-    print("\nEnter mushroom characteristics to test if it's edible or poisonous:")
+    print("\nEnter mushroom the 22 characteristics to test if it's edible or poisonous:")
     sample = create_mushroom_sample()
     
     # Preprocess the sample
